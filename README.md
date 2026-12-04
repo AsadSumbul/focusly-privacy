@@ -1,6 +1,6 @@
 # Focusly
 
-Legal pages for the Focusly Android app by Twins Dev.
+Legal pages for the Focusly Android app by Twins Dev. Live at https://asadsumbul.github.io/focusly-privacy/
 
 ## Privacy policy
 
